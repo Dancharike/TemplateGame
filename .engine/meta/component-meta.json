@@ -951,7 +951,28 @@
   {
     "typeName": "EnemyComponent",
     "displayName": "Enemy",
-    "fields": [],
+    "fields": [
+      {
+        "name": "_maxSpeed",
+        "type": "number",
+        "default": 60,
+        "min": 0,
+        "max": 360,
+        "slider": true,
+        "label": "Max Speed"
+      },
+      {
+        "name": "_axes",
+        "type": "vector3",
+        "default": [
+          1,
+          1,
+          1
+        ],
+        "step": 0.1,
+        "label": "Axes"
+      }
+    ],
     "isBuiltIn": false,
     "allowMultiple": true,
     "path": "assets/scripts/components/EnemyComponent.ts"

@@ -2,7 +2,7 @@
   "version": 9,
   "entries": {
     "a83e77fe-f797-449f-b365-bfad578f79a9": {
-      "key": "89fa1ad3a19cd644edcfde6768b76a576505a8b7",
+      "key": "2f696df177b870739e2bbb270dbf33e9b2edb5b9",
       "deps": [
         "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/scenes/scn_main.scene",
         "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/skyboxes/sky_day.skybox",
@@ -44,7 +44,7 @@
       ]
     },
     "f56174f9-9228-4e95-ab9a-856b06a1a902": {
-      "key": "1c51a541bcb4380ec759988579f31c176b6850a7",
+      "key": "c76bda5b8b02683ca6067359c6c0181c57335794",
       "deps": [
         "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/materials/mat_enemy.material",
         "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/shaders/shd_enemy.shader",
@@ -52,7 +52,7 @@
       ]
     },
     "aa17600e-23a2-4603-be30-93ad2bd2c1ba": {
-      "key": "355bdaffc2ba4832572489b886382cfa6d1135c1",
+      "key": "f04eb86e3c75a10294e328eacc1c4676d42fc8a8",
       "deps": [
         "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/scenes/scn_enemy.scene",
         "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/materials/mat_enemy.material",
@@ -80,7 +80,7 @@
       ]
     },
     "319cd29e-a785-4438-8797-40ae9e153a3a": {
-      "key": "2515daa286b0697b860d1ebb7a207162124fab6b",
+      "key": "329e434a2196a68aad2d8b5a4d861d5656c93e54",
       "deps": [
         "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/materials/mat_celestial.material",
         "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/shaders/shd_celestial.shader",
