@@ -1,0 +1,13 @@
+{
+    "schemaVersion": 3,
+    "shader": "wireframe",
+    "properties": {
+        "_Color": {
+            "r": 1,
+            "g": 0,
+            "b": 0.7339292253766736,
+            "a": 1
+        }
+    },
+    "castShadows": false
+}

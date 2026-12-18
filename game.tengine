@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 19,
+  "id": "2796ceaf-77b0-4209-bc5d-35a987e84118",
+  "name": "TemplateGame",
+  "version": "0.1.0",
+  "buildMode": "Debug",
+  "createdAt": 1797541098195,
+  "totalActiveTimeSeconds": 8847,
+  "startScene": "a83e77fe-f797-449f-b365-bfad578f79a9",
+  "autoloads": [
+    {
+      "name": "scn_load",
+      "enabled": true,
+      "scene": "fb0bb674-0717-474e-8c3d-ad3b0c266e3c"
+    }
+  ],
+  "inputMaps": [
+    {
+      "name": "Game",
+      "actions": [
+        {
+          "name": "toggle_console",
+          "bindings": [
+            {
+              "key": "Backquote"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Player",
+      "actions": [
+        {
+          "name": "jump",
+          "bindings": [
+            {
+              "key": "Space"
+            }
+          ]
+        },
+        {
+          "name": "crouch",
+          "bindings": [
+            {
+              "key": "Ctrl"
+            }
+          ]
+        },
+        {
+          "name": "move_horizontal",
+          "bindings": [
+            {
+              "key": "A"
+            },
+            {
+              "key": "D"
+            }
+          ],
+          "kind": "axis"
+        },
+        {
+          "name": "move_vertical",
+          "bindings": [
+            {
+              "key": "S"
+            },
+            {
+              "key": "W"
+            }
+          ],
+          "kind": "axis"
+        },
+        {
+          "name": "look_horizontal",
+          "bindings": [
+            {
+              "key": "MouseDeltaX"
+            }
+          ]
+        },
+        {
+          "name": "look_vertical",
+          "bindings": [
+            {
+              "key": "MouseDeltaY"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "macrosMaps": [
+    {
+      "name": "Game",
+      "macros": [
+        {
+          "name": "SENSITIVITY",
+          "type": "number",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "name": "Player",
+      "macros": [
+        {
+          "name": "MOVE_SPEED",
+          "type": "number",
+          "value": 5
+        },
+        {
+          "name": "PLAYER_RADIUS",
+          "type": "number",
+          "value": 0.25
+        }
+      ]
+    }
+  ],
+  "collisionLayers": [
+    {
+      "name": "Static",
+      "collidesWith": [
+        "Dynamic"
+      ]
+    },
+    {
+      "name": "Dynamic",
+      "collidesWith": [
+        "Static"
+      ]
+    },
+    {
+      "name": "Player",
+      "collidesWith": [
+        "Static",
+        "Dynamic"
+      ]
+    }
+  ],
+  "audioBuses": [
+    {
+      "name": "Master",
+      "parent": "",
+      "volume": 1,
+      "muted": false,
+      "rememberVolume": true,
+      "filter": "None",
+      "cutoff": 1000
+    },
+    {
+      "name": "Music",
+      "parent": "Master",
+      "volume": 1,
+      "muted": false,
+      "rememberVolume": true,
+      "filter": "None",
+      "cutoff": 1000
+    },
+    {
+      "name": "SFX",
+      "parent": "Master",
+      "volume": 1,
+      "muted": false,
+      "rememberVolume": true,
+      "filter": "None",
+      "cutoff": 1000
+    }
+  ],
+  "playWindow": {
+    "width": 1600,
+    "height": 900,
+    "fullscreen": false
+  },
+  "renderResolution": {
+    "enabled": false,
+    "width": 1920,
+    "height": 1080
+  },
+  "graphics": {
+    "antiAliasing": "None",
+    "shadows": {
+      "bias": 1,
+      "normalBias": 1,
+      "fade": 0.1,
+      "maxShadowedLights": 4,
+      "lightShadowDistance": 50,
+      "cascades": {
+        "near": 6,
+        "mid": 16,
+        "far": 45
+      }
+    },
+    "bloom": {
+      "enabled": true,
+      "threshold": 0.85,
+      "intensity": 0.6,
+      "scatter": 0.7,
+      "quality": "High"
+    },
+    "tonemapping": "None",
+    "exposure": 1,
+    "shadowQuality": "High",
+    "environmentQuality": "Medium"
+  },
+  "loadingScreen": {
+    "custom": false,
+    "html": "",
+    "screen": "Logo",
+    "background": "#0b0b0d",
+    "indicator": "Bar",
+    "image": "",
+    "imageMode": "Fill",
+    "motion": "Zoom"
+  },
+  "uiScale": {
+    "mode": "DPI",
+    "referenceWidth": 1920,
+    "referenceHeight": 1080,
+    "scale": 1
+  },
+  "explorerColors": {
+    "assets/skyboxes": "pink",
+    "assets/sprites": "pink",
+    "assets/textures": "pink",
+    "assets/scripts": "purple",
+    "assets/shaders": "purple",
+    "assets/scenes": "blue",
+    "assets/materials": "teal"
+  }
+}

@@ -1,0 +1,967 @@
+[
+  {
+    "typeName": "AudioSourceComponent",
+    "displayName": "Audio Source",
+    "fields": [
+      {
+        "name": "clip",
+        "type": "asset",
+        "assetType": "audio",
+        "default": "",
+        "label": "Clip"
+      },
+      {
+        "name": "bus",
+        "type": "audioBus",
+        "default": "",
+        "label": "Bus"
+      },
+      {
+        "name": "volume",
+        "type": "number",
+        "default": 1,
+        "min": 0,
+        "max": 1,
+        "step": 0.05,
+        "label": "Volume"
+      },
+      {
+        "name": "loop",
+        "type": "boolean",
+        "default": false,
+        "label": "Loop"
+      },
+      {
+        "name": "spatial",
+        "type": "boolean",
+        "default": true,
+        "label": "Spatial"
+      },
+      {
+        "name": "playOnStart",
+        "type": "boolean",
+        "default": false,
+        "label": "Play On Start"
+      }
+    ],
+    "isBuiltIn": true,
+    "allowMultiple": true
+  },
+  {
+    "typeName": "Camera2DComponent",
+    "displayName": "Camera 2D",
+    "fields": [
+      {
+        "name": "current",
+        "type": "boolean",
+        "default": false,
+        "label": "Current"
+      },
+      {
+        "name": "size",
+        "type": "number",
+        "default": 5,
+        "min": 0.01,
+        "step": 0.5,
+        "label": "Size"
+      },
+      {
+        "name": "near",
+        "type": "number",
+        "default": 0.1,
+        "min": 0.001,
+        "step": 0.01,
+        "label": "Near"
+      },
+      {
+        "name": "far",
+        "type": "number",
+        "default": 1000,
+        "min": 0.01,
+        "step": 10,
+        "label": "Far"
+      }
+    ],
+    "isBuiltIn": true,
+    "allowMultiple": false
+  },
+  {
+    "typeName": "Camera3DComponent",
+    "displayName": "Camera 3D",
+    "fields": [
+      {
+        "name": "current",
+        "type": "boolean",
+        "default": false,
+        "label": "Current"
+      },
+      {
+        "name": "fov",
+        "type": "number",
+        "default": 75,
+        "min": 1,
+        "max": 179,
+        "step": 1,
+        "label": "FOV"
+      },
+      {
+        "name": "near",
+        "type": "number",
+        "default": 0.1,
+        "min": 0.001,
+        "step": 0.01,
+        "label": "Near"
+      },
+      {
+        "name": "far",
+        "type": "number",
+        "default": 1000,
+        "min": 0.01,
+        "step": 10,
+        "label": "Far"
+      }
+    ],
+    "isBuiltIn": true,
+    "allowMultiple": false
+  },
+  {
+    "typeName": "ChainIKComponent",
+    "displayName": "Chain IK",
+    "fields": [
+      {
+        "name": "endBone",
+        "type": "object",
+        "label": "End Bone"
+      },
+      {
+        "name": "boneCount",
+        "type": "int",
+        "default": 3,
+        "min": 1,
+        "max": 64,
+        "label": "Bone Count"
+      },
+      {
+        "name": "target",
+        "type": "object",
+        "label": "Target"
+      },
+      {
+        "name": "weight",
+        "type": "number",
+        "default": 1,
+        "min": 0,
+        "max": 1,
+        "step": 0.01,
+        "slider": true,
+        "label": "Weight"
+      }
+    ],
+    "isBuiltIn": true,
+    "allowMultiple": true
+  },
+  {
+    "typeName": "DirectionalLightComponent",
+    "displayName": "Directional Light",
+    "fields": [
+      {
+        "name": "color",
+        "type": "color",
+        "default": "#ffffff",
+        "alpha": false,
+        "label": "Color"
+      },
+      {
+        "name": "castShadows",
+        "type": "boolean",
+        "default": false,
+        "label": "Cast Shadows"
+      },
+      {
+        "name": "intensity",
+        "type": "number",
+        "default": 1,
+        "min": 0,
+        "step": 0.1,
+        "label": "Intensity"
+      }
+    ],
+    "isBuiltIn": true,
+    "allowMultiple": false
+  },
+  {
+    "typeName": "EnvironmentComponent",
+    "displayName": "Environment",
+    "fields": [
+      {
+        "name": "skyMode",
+        "type": "enum",
+        "options": [
+          "Color",
+          "Skybox",
+          "Material"
+        ],
+        "default": "Color",
+        "label": "Sky"
+      },
+      {
+        "name": "skyColor",
+        "type": "color",
+        "default": "#87cfeb",
+        "alpha": false,
+        "label": "Sky Color"
+      },
+      {
+        "name": "skybox",
+        "type": "asset",
+        "assetType": "skybox",
+        "default": "",
+        "label": "Skybox"
+      },
+      {
+        "name": "skyboxTint",
+        "type": "color",
+        "default": "#ffffff",
+        "alpha": false,
+        "label": "Tint"
+      },
+      {
+        "name": "skyboxExposure",
+        "type": "number",
+        "default": 1,
+        "min": 0,
+        "step": 0.05,
+        "label": "Exposure"
+      },
+      {
+        "name": "skyboxRotation",
+        "type": "number",
+        "default": 0,
+        "step": 1,
+        "label": "Rotation"
+      },
+      {
+        "name": "skyboxOffset",
+        "type": "number",
+        "default": 0,
+        "step": 0.01,
+        "label": "Offset"
+      },
+      {
+        "name": "skyMaterial",
+        "type": "asset",
+        "assetType": "material",
+        "usedFor": "sky",
+        "default": "",
+        "label": "Sky Material"
+      },
+      {
+        "name": "fog",
+        "type": "boolean",
+        "default": false,
+        "label": "Fog"
+      },
+      {
+        "name": "fogColor",
+        "type": "color",
+        "default": "#87cfeb",
+        "alpha": false,
+        "label": "Fog Color"
+      },
+      {
+        "name": "fogDensity",
+        "type": "number",
+        "default": 0.01,
+        "min": 0,
+        "step": 0.001,
+        "label": "Fog Density"
+      },
+      {
+        "name": "ambientSource",
+        "type": "enum",
+        "options": [
+          "Color",
+          "Sky"
+        ],
+        "default": "Color",
+        "label": "Ambient"
+      },
+      {
+        "name": "ambientColor",
+        "type": "color",
+        "default": "#ffffff",
+        "alpha": false,
+        "label": "Ambient Color"
+      },
+      {
+        "name": "ambientIntensity",
+        "type": "number",
+        "default": 0.3,
+        "min": 0,
+        "step": 0.05,
+        "label": "Ambient Intensity"
+      }
+    ],
+    "isBuiltIn": true,
+    "allowMultiple": false
+  },
+  {
+    "typeName": "FootIKComponent",
+    "displayName": "Foot IK",
+    "fields": [
+      {
+        "name": "bodyType",
+        "type": "enum",
+        "options": [
+          "Humanoid",
+          "Animal"
+        ],
+        "default": "Humanoid",
+        "label": "Body Type"
+      },
+      {
+        "name": "leftFoot",
+        "type": "object",
+        "label": "Left Foot"
+      },
+      {
+        "name": "rightFoot",
+        "type": "object",
+        "label": "Right Foot"
+      },
+      {
+        "name": "frontLeftFoot",
+        "type": "object",
+        "label": "Front Left Foot"
+      },
+      {
+        "name": "frontRightFoot",
+        "type": "object",
+        "label": "Front Right Foot"
+      },
+      {
+        "name": "groundLayers",
+        "type": "layer",
+        "array": true,
+        "default": [],
+        "label": "Ground Layers"
+      },
+      {
+        "name": "rayHeight",
+        "type": "number",
+        "default": 0.5,
+        "min": 0,
+        "step": 0.05,
+        "label": "Ray Height"
+      },
+      {
+        "name": "maxTilt",
+        "type": "number",
+        "default": 30,
+        "min": 0,
+        "max": 90,
+        "step": 1,
+        "label": "Max Tilt"
+      },
+      {
+        "name": "smoothing",
+        "type": "number",
+        "default": 10,
+        "min": 0,
+        "step": 1,
+        "label": "Smoothing"
+      },
+      {
+        "name": "weight",
+        "type": "number",
+        "default": 1,
+        "min": 0,
+        "max": 1,
+        "step": 0.01,
+        "slider": true,
+        "label": "Weight"
+      },
+      {
+        "name": "lowerPelvis",
+        "type": "boolean",
+        "default": false,
+        "label": "Lower Pelvis",
+        "group": "pelvis",
+        "groupLabel": "Pelvis"
+      },
+      {
+        "name": "pelvisBone",
+        "type": "object",
+        "label": "Pelvis Bone",
+        "group": "pelvis"
+      },
+      {
+        "name": "chestBone",
+        "type": "object",
+        "label": "Chest Bone",
+        "group": "pelvis"
+      }
+    ],
+    "isBuiltIn": true,
+    "allowMultiple": false
+  },
+  {
+    "typeName": "LightProbeVolumeComponent",
+    "displayName": "Light Probe Volume",
+    "fields": [
+      {
+        "name": "size",
+        "type": "vector3",
+        "default": [
+          10,
+          10,
+          10
+        ],
+        "step": 0.5,
+        "label": "Size"
+      },
+      {
+        "name": "probeSpacing",
+        "type": "number",
+        "default": 2,
+        "min": 0.1,
+        "step": 0.25,
+        "label": "Probe Spacing"
+      },
+      {
+        "name": "edgeBlend",
+        "type": "number",
+        "default": 1,
+        "min": 0,
+        "step": 0.1,
+        "label": "Edge Blend"
+      },
+      {
+        "name": "normalOffset",
+        "type": "number",
+        "default": 0.2,
+        "min": 0,
+        "step": 0.05,
+        "label": "Normal Offset"
+      }
+    ],
+    "isBuiltIn": true,
+    "allowMultiple": false
+  },
+  {
+    "typeName": "LimbIKComponent",
+    "displayName": "Limb IK",
+    "fields": [
+      {
+        "name": "endBone",
+        "type": "object",
+        "label": "End Bone"
+      },
+      {
+        "name": "target",
+        "type": "object",
+        "label": "Target"
+      },
+      {
+        "name": "matchRotation",
+        "type": "boolean",
+        "default": true,
+        "label": "Match Rotation"
+      },
+      {
+        "name": "weight",
+        "type": "number",
+        "default": 1,
+        "min": 0,
+        "max": 1,
+        "step": 0.01,
+        "slider": true,
+        "label": "Weight"
+      }
+    ],
+    "isBuiltIn": true,
+    "allowMultiple": true
+  },
+  {
+    "typeName": "LODComponent",
+    "displayName": "LOD",
+    "fields": [
+      {
+        "name": "radius",
+        "type": "number",
+        "default": 0.1,
+        "min": 0,
+        "step": 0.05,
+        "label": "Radius"
+      }
+    ],
+    "isBuiltIn": true,
+    "allowMultiple": false
+  },
+  {
+    "typeName": "LookAtIKComponent",
+    "displayName": "Look At IK",
+    "fields": [
+      {
+        "name": "target",
+        "type": "object",
+        "label": "Target"
+      },
+      {
+        "name": "weight",
+        "type": "number",
+        "default": 1,
+        "min": 0,
+        "max": 1,
+        "step": 0.01,
+        "slider": true,
+        "label": "Weight"
+      },
+      {
+        "name": "maxAngle",
+        "type": "number",
+        "default": 70,
+        "min": 0,
+        "max": 180,
+        "step": 1,
+        "label": "Max Angle"
+      },
+      {
+        "name": "head",
+        "type": "object",
+        "label": "Head",
+        "group": "bones",
+        "groupLabel": "Bones"
+      },
+      {
+        "name": "headWeight",
+        "type": "number",
+        "default": 1,
+        "min": 0,
+        "max": 1,
+        "step": 0.05,
+        "slider": true,
+        "label": "Head Weight",
+        "group": "bones"
+      },
+      {
+        "name": "neck",
+        "type": "object",
+        "label": "Neck",
+        "group": "bones"
+      },
+      {
+        "name": "neckWeight",
+        "type": "number",
+        "default": 0.5,
+        "min": 0,
+        "max": 1,
+        "step": 0.05,
+        "slider": true,
+        "label": "Neck Weight",
+        "group": "bones"
+      },
+      {
+        "name": "spine",
+        "type": "object",
+        "label": "Spine",
+        "group": "bones"
+      },
+      {
+        "name": "spineWeight",
+        "type": "number",
+        "default": 0.3,
+        "min": 0,
+        "max": 1,
+        "step": 0.05,
+        "slider": true,
+        "label": "Spine Weight",
+        "group": "bones"
+      }
+    ],
+    "isBuiltIn": true,
+    "allowMultiple": false
+  },
+  {
+    "typeName": "MeshColliderComponent",
+    "displayName": "Mesh Collider",
+    "fields": [
+      {
+        "name": "isTrigger",
+        "type": "boolean",
+        "default": false,
+        "label": "Is Trigger"
+      },
+      {
+        "name": "mode",
+        "type": "enum",
+        "options": [
+          "Static",
+          "Kinematic"
+        ],
+        "default": "Static",
+        "label": "Mode"
+      },
+      {
+        "name": "sphereRadius",
+        "type": "number",
+        "default": 1,
+        "min": 0,
+        "step": 0.1,
+        "label": "Sphere Radius"
+      }
+    ],
+    "isBuiltIn": true,
+    "allowMultiple": true
+  },
+  {
+    "typeName": "MeshRendererComponent",
+    "displayName": "Mesh Renderer",
+    "fields": [],
+    "isBuiltIn": true,
+    "allowMultiple": false
+  },
+  {
+    "typeName": "ModelAnimatorComponent",
+    "displayName": "Model Animator",
+    "fields": [
+      {
+        "name": "model",
+        "type": "asset",
+        "assetType": "model",
+        "animated": true,
+        "default": "",
+        "label": "Model"
+      },
+      {
+        "name": "extraClips",
+        "type": "asset",
+        "assetType": "model",
+        "animated": true,
+        "array": true,
+        "default": [],
+        "label": "Extra Clips"
+      },
+      {
+        "name": "graph",
+        "type": "asset",
+        "assetType": "animation",
+        "default": "",
+        "label": "Graph"
+      },
+      {
+        "name": "clip",
+        "type": "string",
+        "default": "",
+        "label": "Clip"
+      },
+      {
+        "name": "autoplay",
+        "type": "boolean",
+        "default": true,
+        "label": "Autoplay"
+      },
+      {
+        "name": "loop",
+        "type": "boolean",
+        "default": true,
+        "label": "Loop"
+      },
+      {
+        "name": "speed",
+        "type": "number",
+        "default": 1,
+        "min": 0,
+        "step": 0.1,
+        "label": "Speed"
+      },
+      {
+        "name": "offscreen",
+        "type": "enum",
+        "options": [
+          "Always",
+          "Pause"
+        ],
+        "default": "Always",
+        "label": "Offscreen"
+      }
+    ],
+    "isBuiltIn": true,
+    "allowMultiple": false
+  },
+  {
+    "typeName": "ModelDeformerComponent",
+    "displayName": "Model Deformer",
+    "fields": [
+      {
+        "name": "model",
+        "type": "asset",
+        "assetType": "model",
+        "default": "",
+        "label": "Model"
+      },
+      {
+        "name": "node",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "step": 1,
+        "label": "Node"
+      }
+    ],
+    "isBuiltIn": true,
+    "allowMultiple": false
+  },
+  {
+    "typeName": "OccluderComponent",
+    "displayName": "Occluder",
+    "fields": [
+      {
+        "name": "size",
+        "type": "vector3",
+        "default": [
+          1,
+          1,
+          1
+        ],
+        "step": 0.1,
+        "label": "Size (no mesh only)"
+      }
+    ],
+    "isBuiltIn": true,
+    "allowMultiple": false
+  },
+  {
+    "typeName": "ParticleEmitterComponent",
+    "displayName": "Particle Emitter",
+    "fields": [
+      {
+        "name": "effectAsset",
+        "type": "asset",
+        "assetType": "particle",
+        "default": "",
+        "label": "Effect"
+      },
+      {
+        "name": "playOnStart",
+        "type": "boolean",
+        "default": false,
+        "label": "Play On Start"
+      }
+    ],
+    "isBuiltIn": true,
+    "allowMultiple": true
+  },
+  {
+    "typeName": "PointLightComponent",
+    "displayName": "Point Light",
+    "fields": [
+      {
+        "name": "color",
+        "type": "color",
+        "default": "#ffffff",
+        "alpha": false,
+        "label": "Color"
+      },
+      {
+        "name": "castShadows",
+        "type": "boolean",
+        "default": false,
+        "label": "Cast Shadows"
+      },
+      {
+        "name": "intensity",
+        "type": "number",
+        "default": 5,
+        "min": 0,
+        "step": 0.1,
+        "label": "Intensity"
+      },
+      {
+        "name": "range",
+        "type": "number",
+        "default": 10,
+        "min": 0,
+        "step": 0.5,
+        "label": "Range"
+      }
+    ],
+    "isBuiltIn": true,
+    "allowMultiple": false
+  },
+  {
+    "typeName": "PostProcessComponent",
+    "displayName": "Post Process",
+    "fields": [],
+    "isBuiltIn": true,
+    "allowMultiple": false
+  },
+  {
+    "typeName": "ShadowCasterComponent",
+    "displayName": "Shadow Caster",
+    "fields": [],
+    "isBuiltIn": true,
+    "allowMultiple": false
+  },
+  {
+    "typeName": "ShapeColliderComponent",
+    "displayName": "Shape Collider",
+    "fields": [
+      {
+        "name": "isTrigger",
+        "type": "boolean",
+        "default": false,
+        "label": "Is Trigger"
+      },
+      {
+        "name": "shape",
+        "type": "enum",
+        "options": [
+          "Box",
+          "Sphere",
+          "Capsule"
+        ],
+        "default": "Box",
+        "label": "Shape"
+      },
+      {
+        "name": "size",
+        "type": "vector3",
+        "default": [
+          0,
+          0,
+          0
+        ],
+        "step": 0.1,
+        "label": "Size"
+      },
+      {
+        "name": "radius",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "step": 0.1,
+        "label": "Radius"
+      },
+      {
+        "name": "height",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "step": 0.1,
+        "label": "Height"
+      }
+    ],
+    "isBuiltIn": true,
+    "allowMultiple": true
+  },
+  {
+    "typeName": "SpotLightComponent",
+    "displayName": "Spot Light",
+    "fields": [
+      {
+        "name": "color",
+        "type": "color",
+        "default": "#ffffff",
+        "alpha": false,
+        "label": "Color"
+      },
+      {
+        "name": "castShadows",
+        "type": "boolean",
+        "default": false,
+        "label": "Cast Shadows"
+      },
+      {
+        "name": "intensity",
+        "type": "number",
+        "default": 5,
+        "min": 0,
+        "step": 0.1,
+        "label": "Intensity"
+      },
+      {
+        "name": "range",
+        "type": "number",
+        "default": 10,
+        "min": 0,
+        "step": 0.5,
+        "label": "Range"
+      },
+      {
+        "name": "innerConeDeg",
+        "type": "number",
+        "default": 30,
+        "min": 0,
+        "max": 89,
+        "step": 1,
+        "label": "Inner"
+      },
+      {
+        "name": "outerConeDeg",
+        "type": "number",
+        "default": 45,
+        "min": 0,
+        "max": 89,
+        "step": 1,
+        "label": "Outer"
+      }
+    ],
+    "isBuiltIn": true,
+    "allowMultiple": false
+  },
+  {
+    "typeName": "SpriteRendererComponent",
+    "displayName": "Sprite Renderer",
+    "fields": [
+      {
+        "name": "sprite",
+        "type": "asset",
+        "assetType": "sprite",
+        "default": "",
+        "label": "Sprite"
+      },
+      {
+        "name": "pixelsPerUnit",
+        "type": "number",
+        "default": 100,
+        "min": 1,
+        "step": 1,
+        "label": "Pixels Per Unit"
+      },
+      {
+        "name": "material",
+        "type": "asset",
+        "assetType": "material",
+        "default": "",
+        "label": "Material"
+      }
+    ],
+    "isBuiltIn": true,
+    "allowMultiple": false
+  },
+  {
+    "typeName": "ConsoleComponent",
+    "displayName": "Console",
+    "fields": [],
+    "isBuiltIn": false,
+    "allowMultiple": true,
+    "path": "assets/scripts/components/ConsoleComponent.ts"
+  },
+  {
+    "typeName": "EnemyComponent",
+    "displayName": "Enemy",
+    "fields": [],
+    "isBuiltIn": false,
+    "allowMultiple": true,
+    "path": "assets/scripts/components/EnemyComponent.ts"
+  },
+  {
+    "typeName": "MoveComponent",
+    "displayName": "Move",
+    "fields": [],
+    "isBuiltIn": false,
+    "allowMultiple": true,
+    "path": "assets/scripts/components/MoveComponent.ts"
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 13,
+  "objects": [
+    {
+      "id": "c3606b76-a209-4c74-996d-b3fe9cc70263",
+      "name": "scn_player",
+      "script": "",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rx": 0,
+      "ry": 0,
+      "rz": 0,
+      "sx": 1,
+      "sy": 1,
+      "sz": 1,
+      "active": true,
+      "components": []
+    },
+    {
+      "script": "PlayerObject",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rx": 0,
+      "ry": -90,
+      "rz": 0,
+      "sx": 1,
+      "sy": 1,
+      "sz": 1,
+      "active": true,
+      "parent": "c3606b76-a209-4c74-996d-b3fe9cc70263",
+      "name": "player",
+      "id": "9da1b292-782f-4041-9b28-932c2122c8bd",
+      "components": [
+        {
+          "type": "Camera3DComponent",
+          "current": true,
+          "fov": 90,
+          "near": 0.1,
+          "far": 1000
+        }
+      ]
+    }
+  ]
+}

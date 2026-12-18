@@ -1,0 +1,103 @@
+{
+  "version": 9,
+  "entries": {
+    "a83e77fe-f797-449f-b365-bfad578f79a9": {
+      "key": "89fa1ad3a19cd644edcfde6768b76a576505a8b7",
+      "deps": [
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/scenes/scn_main.scene",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/skyboxes/sky_day.skybox",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/skyboxes/sky_day.skybox.asset",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/textures/skybox/tex_sky_px.png",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/textures/skybox/tex_sky_px.png.asset",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/textures/skybox/tex_sky_nx.png",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/textures/skybox/tex_sky_nx.png.asset",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/textures/skybox/tex_sky_py.png",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/textures/skybox/tex_sky_py.png.asset",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/textures/skybox/tex_sky_ny.png",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/textures/skybox/tex_sky_ny.png.asset",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/textures/skybox/tex_sky_pz.png",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/textures/skybox/tex_sky_pz.png.asset",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/textures/skybox/tex_sky_nz.png",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/textures/skybox/tex_sky_nz.png.asset",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/materials/mat_celestial.material",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/shaders/shd_celestial.shader",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/shaders/shd_celestial.wgsl",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/materials/mat_primitive.material",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/materials/mat_wire.material",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/scenes/scn_player.scene",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/scenes/scn_enemy.scene",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/materials/mat_enemy.material",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/shaders/shd_enemy.shader",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/shaders/shd_enemy.wgsl"
+      ]
+    },
+    "7cf1ca52-beb9-47b7-9e6f-6fd99aeff835": {
+      "key": "775b0bd4d99c525d460466362a638b4b6ac659cc",
+      "deps": [
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/materials/mat_wire.material"
+      ]
+    },
+    "6dd9e089-8b42-4e81-9696-80733895ded9": {
+      "key": "ccffc0466d3a996f0128f87ddfed37861f1686df",
+      "deps": [
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/materials/mat_primitive.material"
+      ]
+    },
+    "f56174f9-9228-4e95-ab9a-856b06a1a902": {
+      "key": "1c51a541bcb4380ec759988579f31c176b6850a7",
+      "deps": [
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/materials/mat_enemy.material",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/shaders/shd_enemy.shader",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/shaders/shd_enemy.wgsl"
+      ]
+    },
+    "aa17600e-23a2-4603-be30-93ad2bd2c1ba": {
+      "key": "355bdaffc2ba4832572489b886382cfa6d1135c1",
+      "deps": [
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/scenes/scn_enemy.scene",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/materials/mat_enemy.material",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/shaders/shd_enemy.shader",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/shaders/shd_enemy.wgsl"
+      ]
+    },
+    "9a820ac9-02b2-40b4-ac53-5afde4583a91": {
+      "key": "49db1cceede825723cc9e224f879b8b928ba66e7",
+      "deps": [
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/skyboxes/sky_day.skybox",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/skyboxes/sky_day.skybox.asset",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/textures/skybox/tex_sky_px.png",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/textures/skybox/tex_sky_px.png.asset",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/textures/skybox/tex_sky_nx.png",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/textures/skybox/tex_sky_nx.png.asset",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/textures/skybox/tex_sky_py.png",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/textures/skybox/tex_sky_py.png.asset",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/textures/skybox/tex_sky_ny.png",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/textures/skybox/tex_sky_ny.png.asset",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/textures/skybox/tex_sky_pz.png",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/textures/skybox/tex_sky_pz.png.asset",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/textures/skybox/tex_sky_nz.png",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/textures/skybox/tex_sky_nz.png.asset"
+      ]
+    },
+    "319cd29e-a785-4438-8797-40ae9e153a3a": {
+      "key": "2515daa286b0697b860d1ebb7a207162124fab6b",
+      "deps": [
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/materials/mat_celestial.material",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/shaders/shd_celestial.shader",
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/shaders/shd_celestial.wgsl"
+      ]
+    },
+    "6ea1cb96-9ec1-431c-9a3a-40aa344e9a13": {
+      "key": "0e0f45e484fdefe70c889813deaa6168bc5bffa7",
+      "deps": [
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/scenes/scn_player.scene"
+      ]
+    },
+    "fb0bb674-0717-474e-8c3d-ad3b0c266e3c": {
+      "key": "f662a04f294ea706d3b99cd749a40ad93818683b",
+      "deps": [
+        "D:/Programming/Projects/TemplateEngine/TemplateGame/assets/scenes/scn_load.scene"
+      ]
+    }
+  }
+}

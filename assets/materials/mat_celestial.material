@@ -1,0 +1,14 @@
+{
+    "schemaVersion": 3,
+    "shader": "21365714-8cd3-451a-b875-51b0254e00ba",
+    "properties": {
+        "t_diffuse": "",
+        "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+        }
+    },
+    "blendModeOverride": "additive"
+}

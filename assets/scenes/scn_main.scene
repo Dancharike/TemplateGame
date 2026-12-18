@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 13,
+  "objects": [
+    {
+      "id": "e890ca9e-59a6-41fc-ad3c-5c0348c851a8",
+      "name": "scn_main",
+      "script": "",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rx": 0,
+      "ry": 0,
+      "rz": 0,
+      "sx": 1,
+      "sy": 1,
+      "sz": 1,
+      "active": true,
+      "components": [
+        {
+          "type": "EnvironmentComponent",
+          "skyMode": "Skybox",
+          "skyColor": {
+            "r": 0.529,
+            "g": 0.812,
+            "b": 0.922,
+            "a": 1
+          },
+          "skybox": "9a820ac9-02b2-40b4-ac53-5afde4583a91",
+          "skyboxTint": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "skyboxExposure": 1,
+          "skyboxRotation": 0,
+          "skyboxOffset": 0,
+          "skyMaterial": "",
+          "fog": false,
+          "fogColor": {
+            "r": 0.529,
+            "g": 0.812,
+            "b": 0.922,
+            "a": 1
+          },
+          "fogDensity": 0.01,
+          "ambientSource": "Color",
+          "ambientColor": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "ambientIntensity": 0.3
+        }
+      ]
+    },
+    {
+      "script": "",
+      "x": 0,
+      "y": 100,
+      "z": -100,
+      "rx": 225,
+      "ry": 0,
+      "rz": 0,
+      "sx": 10,
+      "sy": 10,
+      "sz": 10,
+      "active": true,
+      "parent": "e890ca9e-59a6-41fc-ad3c-5c0348c851a8",
+      "name": "sun",
+      "id": "9528dc63-9ece-43f1-9995-4558e563066c",
+      "components": [
+        {
+          "type": "DirectionalLightComponent",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "castShadows": true,
+          "intensity": 0.67
+        },
+        {
+          "type": "SpriteRendererComponent",
+          "sprite": "121171d4-5eec-4221-a6a8-4b786d081d59",
+          "pixelsPerUnit": 100,
+          "material": "319cd29e-a785-4438-8797-40ae9e153a3a"
+        }
+      ]
+    },
+    {
+      "script": "",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "rx": 0,
+      "ry": 0,
+      "rz": 0,
+      "sx": 10,
+      "sy": 10,
+      "sz": 10,
+      "active": true,
+      "parent": "e890ca9e-59a6-41fc-ad3c-5c0348c851a8",
+      "name": "floor",
+      "id": "0fcd67de-3b89-4e09-bfad-ae37d63aefa5",
+      "components": [
+        {
+          "type": "MeshRendererComponent",
+          "meshes": [
+            {
+              "material": "6dd9e089-8b42-4e81-9696-80733895ded9",
+              "primitive": {
+                "shape": "plane"
+              }
+            },
+            {
+              "material": "7cf1ca52-beb9-47b7-9e6f-6fd99aeff835",
+              "primitive": {
+                "shape": "plane"
+              }
+            }
+          ]
+        },
+        {
+          "type": "ShapeColliderComponent",
+          "isTrigger": false,
+          "shape": "Box",
+          "size": [
+            0,
+            0,
+            0
+          ],
+          "radius": 0,
+          "height": 0
+        }
+      ]
+    },
+    {
+      "id": "65f86346-d112-4d1b-a157-57fe8a18181e",
+      "name": "scn_player",
+      "script": "",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rx": 0,
+      "ry": 0,
+      "rz": 0,
+      "sx": 1,
+      "sy": 1,
+      "sz": 1,
+      "active": true,
+      "components": [],
+      "instance": "6ea1cb96-9ec1-431c-9a3a-40aa344e9a13",
+      "parent": "e890ca9e-59a6-41fc-ad3c-5c0348c851a8",
+      "editable": true,
+      "overrides": {
+        "9da1b292-782f-4041-9b28-932c2122c8bd": {
+          "x": -5,
+          "y": 2
+        }
+      }
+    },
+    {
+      "id": "e2ad95fd-5cc7-4e98-806d-fa05c977a3c0",
+      "name": "scn_enemy",
+      "script": "",
+      "x": 0,
+      "y": 2,
+      "z": 0,
+      "rx": 0,
+      "ry": 0,
+      "rz": 0,
+      "sx": 1,
+      "sy": 1,
+      "sz": 1,
+      "active": true,
+      "components": [],
+      "instance": "aa17600e-23a2-4603-be30-93ad2bd2c1ba",
+      "parent": "e890ca9e-59a6-41fc-ad3c-5c0348c851a8"
+    }
+  ]
+}

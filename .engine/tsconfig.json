@@ -1,0 +1,25 @@
+{
+  "extends": "D:/Programming/Projects/VSCode/TemplateEngine/release/win-unpacked/resources/app/tsconfig.game.json",
+  "compilerOptions": {
+    "typeRoots": [
+      "D:/Programming/Projects/VSCode/TemplateEngine/release/win-unpacked/resources/app/node_modules/@types",
+      "D:/Programming/Projects/VSCode/TemplateEngine/release/win-unpacked/resources/app/node_modules"
+    ],
+    "paths": {
+      "@engine": [
+        "D:/Programming/Projects/VSCode/TemplateEngine/release/win-unpacked/resources/app/src/index.ts"
+      ],
+      "@engine/*": [
+        "D:/Programming/Projects/VSCode/TemplateEngine/release/win-unpacked/resources/app/src/*"
+      ]
+    }
+  },
+  "include": [
+    "./**/*",
+    "../assets/**/*",
+    "D:/Programming/Projects/VSCode/TemplateEngine/release/win-unpacked/resources/app/src/types.d.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}
